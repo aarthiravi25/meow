@@ -8,6 +8,6 @@ public class contoller {
 
     @GetMapping("/")
     public String home() {
-        return "Welcome to Spring Boot!";
+        return "April Fool!";
     }
 }
